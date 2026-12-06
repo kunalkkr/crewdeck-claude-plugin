@@ -7,7 +7,7 @@
   "homepage": "https://crewdeck.space/developers/mcp",
   "license": "MIT",
   "keywords": ["issues", "tickets", "project-management", "sprints", "helpdesk", "mcp"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://crewdeck.space/developers/mcp",
   "supportUrl": "https://crewdeck.space/contact?topic=support",
   "privacyPolicyUrl": "https://crewdeck.space/legal/privacy",
