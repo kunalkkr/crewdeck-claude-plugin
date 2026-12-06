@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crewdeck": {
+      "type": "http",
+      "url": "https://mcp.crewdeck.space/mcp"
+    }
+  }
+}

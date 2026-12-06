@@ -1,0 +1,15 @@
+{
+  "name": "crewdeck",
+  "displayName": "Crewdeck",
+  "version": "1.0.0",
+  "description": "Crewdeck: ticket and issue management. Find, create and update issues, check sprints, read docs, handle support tickets and log time from Claude Code.",
+  "author": { "name": "Crewdeck", "url": "https://crewdeck.space" },
+  "homepage": "https://crewdeck.space/developers/mcp",
+  "license": "MIT",
+  "keywords": ["issues", "tickets", "project-management", "sprints", "helpdesk", "mcp"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://crewdeck.space/developers/mcp",
+  "supportUrl": "https://crewdeck.space/contact?topic=support",
+  "privacyPolicyUrl": "https://crewdeck.space/legal/privacy",
+  "termsOfServiceUrl": "https://crewdeck.space/legal/terms"
+}

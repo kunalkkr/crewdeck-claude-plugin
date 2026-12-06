@@ -1,0 +1,12 @@
+{
+  "name": "crewdeck",
+  "owner": { "name": "Crewdeck", "url": "https://crewdeck.space" },
+  "metadata": { "description": "Official Claude Code plugins for Crewdeck, the free workspace for product teams." },
+  "plugins": [
+    {
+      "name": "crewdeck",
+      "source": "./plugins/crewdeck",
+      "description": "Crewdeck: ticket and issue management. Projects, issues, sprints, docs, support tickets and time tracking from Claude Code."
+    }
+  ]
+}
