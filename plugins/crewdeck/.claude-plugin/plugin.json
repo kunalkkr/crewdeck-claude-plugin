@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Crewdeck: ticket and issue management. Find, create and update issues, check sprints, read docs, handle support tickets and log time from Claude Code.",
   "author": { "name": "Crewdeck", "url": "https://crewdeck.space" },
+  "repository": "https://github.com/kunalkkr/crewdeck-claude-plugin",
   "homepage": "https://crewdeck.space/developers/mcp",
   "license": "MIT",
   "keywords": ["issues", "tickets", "project-management", "sprints", "helpdesk", "mcp"],
