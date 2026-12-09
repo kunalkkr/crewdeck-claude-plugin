@@ -7,7 +7,7 @@ the workflows that work best with it (triage, sprint checks, fixing an issue end
 ## Install
 
 ```
-/plugin marketplace add kunalkkr/crewdeck-claude-plugin
+/plugin marketplace add crewdeck-space/crewdeck-claude-plugin
 /plugin install crewdeck@crewdeck
 ```
 

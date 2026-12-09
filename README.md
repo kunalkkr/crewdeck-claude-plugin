@@ -4,7 +4,7 @@ The official Claude Code plugin marketplace for [Crewdeck](https://crewdeck.spac
 teams: issues, sprints, docs, support tickets and time tracking.
 
 ```
-/plugin marketplace add kunalkkr/crewdeck-claude-plugin
+/plugin marketplace add crewdeck-space/crewdeck-claude-plugin
 /plugin install crewdeck@crewdeck
 ```
 
